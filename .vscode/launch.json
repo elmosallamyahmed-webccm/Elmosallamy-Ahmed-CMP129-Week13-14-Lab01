@@ -1,6 +1,7 @@
 {
   "version": "0.2.0",
   "configurations": [
+    
     {
       "type": "java",
       "name": "Run JavaFX",
@@ -8,7 +9,12 @@
       "mainClass": "${file}",
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",
-      "vmArgs": "--module-path \"C:/Users/AHedhli/Downloads/openjfx-27.0.1_windows-x64_bin-sdk (1)/javafx-sdk-27.0.1/lib\" --add-modules javafx.controls,javafx.media"
+      "vmArgs": "--module-path \"C:/Users/elmosallamy.ahmed/Downloads/openjfx-27.0.1_windows-x64_bin-sdk/javafx-sdk-27.0.1/lib\" --add-modules javafx.controls,javafx.media"
     }
   ]
 }
+
+
+//      "C:\Users\elmosallamy.ahmed\java 2 vm hw\Elmosallamy-Ahmed-CMP129-Week13-14-Lab01\"
+
+//        "C:/Users/elmosallamy.ahmed/Downloads/openjfx-27.0.1_windows-x64_bin-sdk/javafx-sdk-27.0.1/lib"
