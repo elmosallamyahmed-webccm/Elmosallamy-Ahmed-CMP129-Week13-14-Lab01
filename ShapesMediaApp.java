@@ -56,7 +56,7 @@ public class ShapesMediaApp extends Application {
         VBox vbox = new VBox(15, shapes, effects, slider, controls);
         vbox.setAlignment(Pos.CENTER);
         stage.setScene(new Scene(vbox, 500, 400));
-        stage.setTitle("Cosmic Sound");
+        stage.setTitle("SPACE");
         stage.show();
     }
 }
